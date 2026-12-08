@@ -1,7 +1,8 @@
 # Hi there! 👋 I'm Said Gülmez
 
 🚀 **Computer Engineer | Software Development Engineer | .NET & DevOps**
-💻 I design and ship enterprise systems end-to-end — backend, desktop, integrations, infrastructure and the pipelines that deploy them.
+💻 I design and ship enterprise systems end-to-end — backend, desktop, web, integrations, infrastructure and the pipelines that deploy them.
+🏢 10+ years in software · 4.5 years at Güral Porselen · 🌐 [unseensenpai.com](https://unseensenpai.com)
 
 📍 Turkey · 🎯 Focusing
 
@@ -18,6 +19,7 @@ I work across the whole stack of an enterprise product — not just the code, bu
 - **Enterprise .NET platforms** — large, modular, multi-tenant business systems: layered solutions with dozens of projects spanning data access, business logic, service contracts, HTTP APIs, hosts, desktop clients and a dedicated reporting layer. Domains include hospitality/PMS, ERP, cost & event management, production and logistics.
 - **System & government integrations** — e-invoice / e-waybill compliance flows, state-facing regulatory services, and B2B integrations with large corporate partners. SOAP and REST, message queues, FTP drops, Postman-documented contracts.
 - **Industrial & hardware integration** — RFID label production and chip encoding, Zebra/ZPL printing, barcode systems, serial-port devices, document scanners (WIA/TWAIN) and OCR pipelines on the production floor.
+- **Modernization & web migration** — upgrading legacy projects to current .NET and moving desktop applications to the web, including PWAs for tablets and phones, while the existing systems keep running.
 - **Reusable library suites** — internal NuGet packages for shared primitives, result models, configuration management, structured logging, Oracle data access, messaging and UI extensions. Multi-targeted from .NET 6 through .NET 10.
 - **Infrastructure & DevOps** — I run my own servers. Kubernetes, Rancher, Docker/Compose, GitLab CI & GitHub Actions pipelines, container-registry mirroring, SonarQube quality gates, IIS and Linux hosting, VPS administration, reverse proxies and Cake-based build automation.
 - **Open-source Cake addins** — I maintain build-automation addins used for ClickOnce manifest handling, Slack notifications and CI output formatting.
@@ -25,6 +27,19 @@ I work across the whole stack of an enterprise product — not just the code, bu
 ### 🕹️ Side Projects & Self-Hosting
 
 I run my own VPS as a live playground and build full-stack side projects on it end to end — authentication and user accounts, realtime multiplayer sync, leaderboards, admin tooling, reverse proxy config and deployment. Among other things I've rebuilt classic arcade games for the browser, reworking their input handling and extending several of them into online multiplayer with lobbies, matchmaking and bot opponents.
+
+**[unseensenpai.com](https://unseensenpai.com)** — ad-free web apps, most of them usable without an account, in up to six languages:
+
+| App | What it does |
+|---|---|
+| [Finans](https://finans.unseensenpai.com) | Gross-to-net salary, severance/notice pay and inflation-adjusted raise calculators; salary history import from SGK records |
+| [İlan](https://ilan.unseensenpai.com) | Public-sector job listings, application tracking and calendar export |
+| [NeuroBench](https://bench.unseensenpai.com) | 58 reflex, memory and attention tests with daily tasks and friend duels |
+| [Tools](https://tools.unseensenpai.com) | 18 image, PDF, audio and video tools — files are processed in the browser, never uploaded |
+| [Sudoku](https://sudoku.unseensenpai.com) | Classic, Killer, X and Samurai sudoku, every puzzle with a unique solution |
+| [KPSS Rehber](https://kpss.unseensenpai.com) | KPSS topic summaries with full-text search |
+
+The infrastructure behind it is mine too: VPS hardening, self-hosted deployments with Coolify, Cloudflare DNS/SSL/proxy, a shared identity server (SSO) with an admin panel, my own mail server, a VPN and a [status page](https://status.unseensenpai.com).
 
 Beyond that: browser extensions, an Android app, CLI utilities, automation scripts and APM analysis tooling — see below.
 
@@ -48,6 +63,7 @@ Kurumsal bir ürünün tüm stack'inde çalışıyorum — yalnızca kodu değil
 - **Kurumsal .NET platformları** — büyük, modüler, multi-tenant iş sistemleri: data access, business logic, service contract, HTTP API, host, desktop client ve ayrı bir reporting katmanına yayılan onlarca projeden oluşan layered çözümler. Domain'ler: otelcilik/PMS, ERP, maliyet ve event management, üretim ve lojistik.
 - **Sistem ve devlet entegrasyonları** — e-fatura / e-irsaliye uyum süreçleri, devlet tarafına bakan regülasyon servisleri ve büyük kurumsal iş ortaklarıyla B2B entegrasyonları. SOAP ve REST, message queue'lar, FTP transferleri, Postman ile dokümante edilmiş contract'lar.
 - **Endüstriyel ve donanım entegrasyonu** — RFID etiket üretimi ve chip encoding, Zebra/ZPL printing, barkod sistemleri, seri port cihazları, doküman scanner'ları (WIA/TWAIN) ve üretim sahasında OCR pipeline'ları.
+- **Modernizasyon ve web'e geçiş** — eski projeleri güncel .NET sürümlerine taşıma, masaüstü uygulamalarını web'e ve tablet/telefon için PWA olarak geçirme; geçiş boyunca mevcut sistemler kesintisiz çalışır.
 - **Reusable kütüphane setleri** — ortak primitive'ler, result model'leri, configuration management, structured logging, Oracle data access, messaging ve UI extension'ları için dahili NuGet paketleri. .NET 6'dan .NET 10'a multi-targeting.
 - **Altyapı ve DevOps** — Kendi sunucularımı yönetiyorum. Kubernetes, Rancher, Docker/Compose, GitLab CI ve GitHub Actions pipeline'ları, container registry mirroring, SonarQube quality gate'leri, IIS ve Linux hosting, VPS yönetimi, reverse proxy ve Cake tabanlı build otomasyonu.
 - **Açık kaynak Cake addin'leri** — ClickOnce manifest işlemleri, Slack bildirimleri ve CI output formatlaması için kullanılan build otomasyon addin'leri geliştiriyorum.
@@ -55,6 +71,10 @@ Kurumsal bir ürünün tüm stack'inde çalışıyorum — yalnızca kodu değil
 ### 🕹️ Yan Projeler ve Self-Hosting
 
 Kendi VPS'imi canlı bir playground olarak işletiyor, üzerinde uçtan uca full-stack yan projeler geliştiriyorum — authentication ve kullanıcı hesapları, realtime multiplayer senkronizasyonu, leaderboard'lar, admin araçları, reverse proxy konfigürasyonu ve deployment. Bunlar arasında klasik arcade oyunlarını browser için yeniden yazdım; input mekanizmalarını elden geçirip birkaçını lobby, matchmaking ve bot rakip destekli online multiplayer hale getirdim.
+
+**[unseensenpai.com](https://unseensenpai.com)** — reklamsız, çoğu hesap açmadan çalışan, altı dile kadar destekli web uygulamaları: maaş/kıdem/enflasyon hesaplayıcıları ([Finans](https://finans.unseensenpai.com)), kamu ilanı ve başvuru takibi ([İlan](https://ilan.unseensenpai.com)), 58 bilişsel test ([NeuroBench](https://bench.unseensenpai.com)), dosyaları sunucuya yüklemeden tarayıcıda işleyen 18 araç ([Tools](https://tools.unseensenpai.com)), [Sudoku](https://sudoku.unseensenpai.com) ve [KPSS Rehber](https://kpss.unseensenpai.com).
+
+Arkasındaki altyapı da bana ait: VPS sıkılaştırma, Coolify ile self-hosted deployment, Cloudflare DNS/SSL/proxy, admin panelli ortak kimlik sunucusu (SSO), kendi mail sunucum, VPN ve [durum sayfası](https://status.unseensenpai.com).
 
 Bunun dışında: browser extension'ları, bir Android uygulaması, CLI araçları, otomasyon script'leri ve APM analiz araçları — aşağıya bakabilirsiniz.
 
@@ -78,14 +98,15 @@ Son dönemde enerjimin büyük kısmı burada. LLM'leri yalnızca sohbet aracı 
 - **Messaging & Jobs:** RabbitMQ, Kafka, Quartz.NET, Hangfire, Windows Services
 - **Databases:** Oracle (ODP.NET / Managed), MSSQL, PostgreSQL, MySQL, MongoDB, SQLite
 - **Caching & Performance:** Redis, Distributed/Memory/Response Cache, Rate Limiting, Kestrel tuning, BenchmarkDotNet, N+1 query detection
-- **Infrastructure:** Kubernetes, Rancher, Docker, Docker Compose, Linux, VPS administration, nginx, IIS, ClickOnce, self-hosted APIs
+- **Web:** ASP.NET Core, PWA (Progressive Web Apps), responsive UI, i18n (six languages), browser extensions (Chrome MV3, Thunderbird)
+- **Infrastructure:** Kubernetes, Rancher, Docker, Docker Compose, Linux, VPS administration & hardening, Coolify, Cloudflare (DNS, SSL/TLS, proxy), nginx, IIS, ClickOnce, self-hosted mail & VPN
 - **CI/CD:** GitLab CI/CD, GitHub Actions, Cake Build, SonarQube, NuGet & package registries
 - **Resilience:** Polly (retry / circuit breaker), FluentValidation, AutoMapper, Riok.Mapperly
 - **Imaging, OCR & Vision:** AForge, Emgu.CV, SkiaSharp, Tesseract, Leptonica, Nicomsoft OCR, Iron OCR, ZXing.NET, WIA, TWAIN
 - **Hardware:** Zebra printers (ZPL / RFID encoding), RFID readers, barcode scanners, serial ports, scanners
 - **Testing:** xUnit, NUnit, Moq, Shouldly, Bogus/Faker, Coverlet, BenchmarkDotNet, SonarQube Analyzers
 - **Observability:** Serilog, Microsoft.Extensions.Logging, Log4Net, Elastic APM, Elasticsearch, Kibana, Prometheus, OpenTelemetry, Grafana
-- **Security:** JWT / Bearer auth, IdentityServer, OAuth flows, strong-named assemblies, code signing
+- **Security:** JWT / Bearer auth, IdentityServer, OAuth / OpenID Connect, SSO, strong-named assemblies, code signing
 - **Docs:** XML Summaries, Swagger / OpenAPI, Scalar, bilingual (TR/EN) project documentation
 
 ---
@@ -95,7 +116,6 @@ Son dönemde enerjimin büyük kısmı burada. LLM'leri yalnızca sohbet aracı 
 | Project | What it does | Stack |
 |---|---|---|
 | **[elastic-sql-scraper](https://github.com/unseensenpai/elastic-sql-scraper)** | Finds *real* N+1 query problems in Elastic APM data — ranks by waste ratio, not popularity | Python |
-| **[osm-reward-handler](https://github.com/unseensenpai/osm-reward-handler)** | Reward automation with token refresh, per-target countdowns and a dockable in-page panel | JS, MV3 |
 | **[thunderbird-email-downloader](https://github.com/unseensenpai/thunderbird-email-downloader)** | Exports mails as self-contained HTML with attachments (UUIDv7 naming) | JS, MailExtension |
 | **[SOAPServiceApiDotnet8](https://github.com/unseensenpai/SOAPServiceApiDotnet8)** | SOAP service implementation on .NET 8 | C# |
 | **[.Net-8-DevEx-WinForm-DI-IoC-Sample](https://github.com/unseensenpai/.Net-8-DevEx-WinForm-DI-IoC-Sample)** | DevExpress WinForms with proper DI/IoC wiring | C# |
@@ -116,6 +136,7 @@ Also **[public gists](https://gist.github.com/unseensenpai)** — XPO migrations
 
 ## 📫 Connect with Me
 
+[![Website](https://img.shields.io/badge/unseensenpai.com-0A0A0A?logo=googlechrome&logoColor=white&style=for-the-badge)](https://unseensenpai.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://linkedin.com/in/saidgulmez)
 [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&style=for-the-badge)](https://github.com/unseensenpai)
 [![X](https://img.shields.io/badge/X-000000?logo=x&style=for-the-badge)](https://x.com/selmangulmez)
