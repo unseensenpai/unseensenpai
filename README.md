@@ -2,7 +2,7 @@
 
 🚀 **Computer Engineer | Software Development Engineer | .NET & DevOps**
 💻 I design and ship enterprise systems end-to-end — backend, desktop, web, integrations, infrastructure and the pipelines that deploy them.
-🏢 10+ years in software · 4.5 years at Güral Porselen · 🌐 [unseensenpai.com](https://unseensenpai.com)
+🏢 10+ years in software · 4.5 years at Güral Porselen · 🌐 [gulmezlab.com](https://gulmezlab.com)
 
 📍 Turkey · 🎯 Focusing
 
@@ -28,16 +28,20 @@ I work across the whole stack of an enterprise product — not just the code, bu
 
 I run my own VPS as a live playground and build full-stack side projects on it end to end — authentication and user accounts, realtime multiplayer sync, leaderboards, admin tooling, reverse proxy config and deployment. Among other things I've rebuilt classic arcade games for the browser, reworking their input handling and extending several of them into online multiplayer with lobbies, matchmaking and bot opponents.
 
-**[unseensenpai.com](https://unseensenpai.com)** — ad-free web apps, most of them usable without an account, in up to six languages:
+**[gulmezlab.com](https://gulmezlab.com/en/)** — ad-free web apps, most of them usable without an account, in up to six languages (also at [unseensenpai.com](https://unseensenpai.com/en/); screenshots in the [showcase repo](https://github.com/unseensenpai/gulmezlab.com)):
 
 | App | What it does |
 |---|---|
-| [Finans](https://finans.unseensenpai.com) | Gross-to-net salary, severance/notice pay and inflation-adjusted raise calculators; salary history import from SGK records |
-| [İlan](https://ilan.unseensenpai.com) | Public-sector job listings, application tracking and calendar export |
-| [NeuroBench](https://bench.unseensenpai.com) | 58 reflex, memory and attention tests with daily tasks and friend duels |
-| [Tools](https://tools.unseensenpai.com) | 18 image, PDF, audio and video tools — files are processed in the browser, never uploaded |
-| [Sudoku](https://sudoku.unseensenpai.com) | Classic, Killer, X and Samurai sudoku, every puzzle with a unique solution |
-| [KPSS Rehber](https://kpss.unseensenpai.com) | KPSS topic summaries with full-text search |
+| [Finans](https://finans.gulmezlab.com) | Gross-to-net salary, severance/notice pay and inflation-adjusted raise calculators; salary history import from SGK records |
+| [İlan](https://ilan.gulmezlab.com) | Public-sector job listings, application tracking and calendar export |
+| [NeuroBench](https://bench.gulmezlab.com) | 58 reflex, memory and attention tests with daily tasks and friend duels |
+| [Tools](https://tools.gulmezlab.com) | 37 image, PDF, audio, video, developer, design and text tools — files are processed in the browser; only the video downloader runs on the server |
+| [Sudoku](https://sudoku.gulmezlab.com) | Classic, Killer, X and Samurai sudoku, every puzzle with a unique solution |
+| [KPSS Rehber](https://kpss.gulmezlab.com) | KPSS topic summaries with full-text search |
+| [Belge](https://belge.gulmezlab.com) | CV builder, rule-based CV analysis and petition templates, processed in the browser |
+| [Quiz](https://quiz.gulmezlab.com) | Build a quiz, play it live or share it as homework; the questions travel inside the link |
+| [Tunnel](https://tunnel.gulmezlab.com) | Per-app VPN for Windows and Android: choose which programs use your VPN |
+| [Retro Arcade](https://retro.unseensenpai.com) | Two-player online retro games in the browser |
 
 The infrastructure behind it is mine too: VPS hardening, self-hosted deployments with Coolify, Cloudflare DNS/SSL/proxy, a shared identity server (SSO) with an admin panel, my own mail server, a VPN and a [status page](https://status.unseensenpai.com).
 
@@ -72,7 +76,7 @@ Kurumsal bir ürünün tüm stack'inde çalışıyorum — yalnızca kodu değil
 
 Kendi VPS'imi canlı bir playground olarak işletiyor, üzerinde uçtan uca full-stack yan projeler geliştiriyorum — authentication ve kullanıcı hesapları, realtime multiplayer senkronizasyonu, leaderboard'lar, admin araçları, reverse proxy konfigürasyonu ve deployment. Bunlar arasında klasik arcade oyunlarını browser için yeniden yazdım; input mekanizmalarını elden geçirip birkaçını lobby, matchmaking ve bot rakip destekli online multiplayer hale getirdim.
 
-**[unseensenpai.com](https://unseensenpai.com)** — reklamsız, çoğu hesap açmadan çalışan, altı dile kadar destekli web uygulamaları: maaş/kıdem/enflasyon hesaplayıcıları ([Finans](https://finans.unseensenpai.com)), kamu ilanı ve başvuru takibi ([İlan](https://ilan.unseensenpai.com)), 58 bilişsel test ([NeuroBench](https://bench.unseensenpai.com)), dosyaları sunucuya yüklemeden tarayıcıda işleyen 18 araç ([Tools](https://tools.unseensenpai.com)), [Sudoku](https://sudoku.unseensenpai.com) ve [KPSS Rehber](https://kpss.unseensenpai.com).
+**[gulmezlab.com](https://gulmezlab.com)** ([unseensenpai.com](https://unseensenpai.com) adresinde de açık; ekran görüntüleri [tanıtım reposunda](https://github.com/unseensenpai/gulmezlab.com/blob/main/README.tr.md)) — reklamsız, çoğu hesap açmadan çalışan, altı dile kadar destekli web uygulamaları: maaş/kıdem/enflasyon hesaplayıcıları ([Finans](https://finans.gulmezlab.com)), kamu ilanı ve başvuru takibi ([İlan](https://ilan.gulmezlab.com)), 58 bilişsel test ([NeuroBench](https://bench.gulmezlab.com)), dosyaları tarayıcıda işleyen 37 araç ([Tools](https://tools.gulmezlab.com); yalnızca video indirici sunucuda çalışır), [Sudoku](https://sudoku.gulmezlab.com), [KPSS Rehber](https://kpss.gulmezlab.com), CV ve dilekçe araçları ([Belge](https://belge.gulmezlab.com)), quiz hazırlama ([Quiz](https://quiz.gulmezlab.com)), uygulama bazlı VPN ([Tunnel](https://tunnel.gulmezlab.com)) ve iki kişilik retro oyunlar ([Retro Arcade](https://retro.unseensenpai.com)).
 
 Arkasındaki altyapı da bana ait: VPS sıkılaştırma, Coolify ile self-hosted deployment, Cloudflare DNS/SSL/proxy, admin panelli ortak kimlik sunucusu (SSO), kendi mail sunucum, VPN ve [durum sayfası](https://status.unseensenpai.com).
 
@@ -136,7 +140,7 @@ Also **[public gists](https://gist.github.com/unseensenpai)** — XPO migrations
 
 ## 📫 Connect with Me
 
-[![Website](https://img.shields.io/badge/unseensenpai.com-0A0A0A?logo=googlechrome&logoColor=white&style=for-the-badge)](https://unseensenpai.com)
+[![Website](https://img.shields.io/badge/gulmezlab.com-0A0A0A?logo=googlechrome&logoColor=white&style=for-the-badge)](https://gulmezlab.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://linkedin.com/in/saidgulmez)
 [![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&style=for-the-badge)](https://github.com/unseensenpai)
 [![X](https://img.shields.io/badge/X-000000?logo=x&style=for-the-badge)](https://x.com/selmangulmez)
